@@ -1,0 +1,90 @@
+[
+    {
+        "merged": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-debug-31:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-main-33:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-debug-31:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-main-33:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-debug-31:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-main-33:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-debug-31:/layout_fragment_fragment2.xml.flat",
+        "source": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-main-33:/layout/fragment_fragment2.xml"
+    },
+    {
+        "merged": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-debug-31:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-main-33:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-debug-31:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-main-33:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-debug-31:/layout_fragment_fragment1.xml.flat",
+        "source": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-main-33:/layout/fragment_fragment1.xml"
+    },
+    {
+        "merged": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-debug-31:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-main-33:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-debug-31:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-main-33:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-debug-31:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-main-33:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-debug-31:/xml_data_extraction_rules.xml.flat",
+        "source": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-main-33:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.fragment.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "com.example.fragment.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-debug-31:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-main-33:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-debug-31:/xml_backup_rules.xml.flat",
+        "source": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-main-33:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-debug-31:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-main-33:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-debug-31:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-main-33:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-debug-31:/drawable_camera.xml.flat",
+        "source": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-main-33:/drawable/camera.xml"
+    },
+    {
+        "merged": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-debug-31:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-main-33:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-debug-31:/drawable_calendar.xml.flat",
+        "source": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-main-33:/drawable/calendar.xml"
+    },
+    {
+        "merged": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-debug-31:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-main-33:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-debug-31:/drawable_ic_launcher_background.xml.flat",
+        "source": "/home/it/.gradle/daemon/8.13/com.example.fragment.app-main-33:/drawable/ic_launcher_background.xml"
+    }
+]
